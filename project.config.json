@@ -1,0 +1,16 @@
+{
+  "name": "Gnazky Cleaner",
+  "package": "com.gnazkycleaner",
+  "version": "1.0.0",
+  "description": "تطبيق تنظيف شامل للهاتف - الملفات المؤقتة والذاكرة",
+  "platform": "Android",
+  "status": "initialized",
+  "created": "2026-12-01",
+  "target_device": "Redmi Note 15 Pro+ (ece8a73b)",
+  "features_planned": [
+    "تنظيف الملفات المؤقتة",
+    "تنظيف الذاكرة (RAM)",
+    "مسح ذاكرة التخزين المؤقت للتطبيقات"
+  ],
+  "next_steps": "في انتظار المواصفات الدقيقة للبدء في البرمجة"
+}

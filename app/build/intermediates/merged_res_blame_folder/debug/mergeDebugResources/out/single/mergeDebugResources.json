@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/drawable_splash_background.xml.flat",
+        "source": "com.gnazkycleaner.app-main-61:/drawable/splash_background.xml"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.gnazkycleaner.app-main-61:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.gnazkycleaner.app-main-61:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.gnazkycleaner.app-main-61:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.gnazkycleaner.app-main-61:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.gnazkycleaner.app-main-61:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.gnazkycleaner.app-main-61:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.gnazkycleaner.app-main-61:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.gnazkycleaner.app-main-61:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/drawable-nodpi_gnazky_icon_foreground.png.flat",
+        "source": "com.gnazkycleaner.app-main-61:/drawable-nodpi/gnazky_icon_foreground.png"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.gnazkycleaner.app-main-61:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.gnazkycleaner.app-main-61:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/drawable-nodpi_gnazky_logo.png.flat",
+        "source": "com.gnazkycleaner.app-main-61:/drawable-nodpi/gnazky_logo.png"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.gnazkycleaner.app-main-61:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.gnazkycleaner.app-main-61:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.gnazkycleaner.app-main-61:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.gnazkycleaner.app-debug-59:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.gnazkycleaner.app-main-61:/mipmap-hdpi/ic_launcher.png"
+    }
+]

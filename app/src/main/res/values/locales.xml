@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_change_locale" translatable="false">ar,en</string>
+</resources>

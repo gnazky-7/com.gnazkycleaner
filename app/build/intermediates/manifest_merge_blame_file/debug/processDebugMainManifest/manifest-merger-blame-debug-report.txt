@@ -1,0 +1,177 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.gnazkycleaner"
+4    android:versionCode="2"
+5    android:versionName="2.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission
+12-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:5:5-6:38
+13        android:name="android.permission.READ_EXTERNAL_STORAGE"
+13-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:5:22-77
+14        android:maxSdkVersion="32" />
+14-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:6:9-35
+15    <uses-permission
+15-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:7:5-8:38
+16        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+16-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:7:22-78
+17        android:maxSdkVersion="32" />
+17-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:8:9-35
+18    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+18-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:9:5-82
+18-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:9:22-79
+19    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+19-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:10:5-82
+19-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:10:22-79
+20    <uses-permission android:name="android.permission.GET_TASKS" />
+20-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:11:5-68
+20-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:11:22-65
+21    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+21-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:12:5-77
+21-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:12:22-74
+22    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+22-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:13:5-87
+22-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:13:22-84
+23
+24    <permission
+24-->[androidx.core:core:1.12.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\dec934b7b0f1f4292a0bd9660ebdcdc6\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+25        android:name="com.gnazkycleaner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+25-->[androidx.core:core:1.12.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\dec934b7b0f1f4292a0bd9660ebdcdc6\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+26        android:protectionLevel="signature" />
+26-->[androidx.core:core:1.12.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\dec934b7b0f1f4292a0bd9660ebdcdc6\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+27
+28    <uses-permission android:name="com.gnazkycleaner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+28-->[androidx.core:core:1.12.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\dec934b7b0f1f4292a0bd9660ebdcdc6\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+28-->[androidx.core:core:1.12.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\dec934b7b0f1f4292a0bd9660ebdcdc6\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+29
+30    <application
+30-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:15:5-39:19
+31        android:name="com.gnazkycleaner.GnazkyApplication"
+31-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:16:9-42
+32        android:allowBackup="true"
+32-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:17:9-35
+33        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+33-->[androidx.core:core:1.12.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\dec934b7b0f1f4292a0bd9660ebdcdc6\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+34        android:debuggable="true"
+35        android:extractNativeLibs="false"
+36        android:icon="@mipmap/ic_launcher"
+36-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:18:9-43
+37        android:label="@string/app_name"
+37-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:20:9-41
+38        android:largeHeap="true"
+38-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:23:9-33
+39        android:roundIcon="@mipmap/ic_launcher_round"
+39-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:19:9-54
+40        android:supportsRtl="true"
+40-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:21:9-35
+41        android:theme="@style/Theme.GnazkyCleaner" >
+41-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:22:9-51
+42        <activity
+42-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:25:9-37:20
+43            android:name="com.gnazkycleaner.MainActivity"
+43-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:26:13-41
+44            android:configChanges="orientation|screenSize|uiMode|layoutDirection"
+44-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:31:13-82
+45            android:exported="true"
+45-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:27:13-36
+46            android:label="@string/app_name"
+46-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:28:13-45
+47            android:theme="@style/Theme.GnazkyCleaner"
+47-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:29:13-55
+48            android:windowSoftInputMode="adjustResize" >
+48-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:30:13-55
+49            <intent-filter>
+49-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:33:13-36:29
+50                <action android:name="android.intent.action.MAIN" />
+50-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:34:17-69
+50-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:34:25-66
+51
+52                <category android:name="android.intent.category.LAUNCHER" />
+52-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:35:17-77
+52-->C:\Users\gnazk\Desktop\com.gnazkycleaner\app\src\main\AndroidManifest.xml:35:27-74
+53            </intent-filter>
+54        </activity>
+55
+56        <provider
+56-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\685a17a0b66b34af4ed62892048cb073\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+57            android:name="androidx.startup.InitializationProvider"
+57-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\685a17a0b66b34af4ed62892048cb073\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+58            android:authorities="com.gnazkycleaner.androidx-startup"
+58-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\685a17a0b66b34af4ed62892048cb073\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+59            android:exported="false" >
+59-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\685a17a0b66b34af4ed62892048cb073\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+60            <meta-data
+60-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\685a17a0b66b34af4ed62892048cb073\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+61                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+61-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\685a17a0b66b34af4ed62892048cb073\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+62                android:value="androidx.startup" />
+62-->[androidx.emoji2:emoji2:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\685a17a0b66b34af4ed62892048cb073\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+63            <meta-data
+63-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\0d40e4c13d606e6095d87f2ea8975eca\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+64                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+64-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\0d40e4c13d606e6095d87f2ea8975eca\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+65                android:value="androidx.startup" />
+65-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\0d40e4c13d606e6095d87f2ea8975eca\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+66            <meta-data
+66-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+67                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+67-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+68                android:value="androidx.startup" />
+68-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+69        </provider>
+70
+71        <service
+71-->[androidx.room:room-runtime:2.6.1] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\7f853e0c1bdbf13aef2576e331e03976\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+72            android:name="androidx.room.MultiInstanceInvalidationService"
+72-->[androidx.room:room-runtime:2.6.1] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\7f853e0c1bdbf13aef2576e331e03976\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+73            android:directBootAware="true"
+73-->[androidx.room:room-runtime:2.6.1] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\7f853e0c1bdbf13aef2576e331e03976\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+74            android:exported="false" />
+74-->[androidx.room:room-runtime:2.6.1] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\7f853e0c1bdbf13aef2576e331e03976\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+75
+76        <receiver
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+77            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+78            android:directBootAware="false"
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+79            android:enabled="true"
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+80            android:exported="true"
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+81            android:permission="android.permission.DUMP" >
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+82            <intent-filter>
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+83                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+84            </intent-filter>
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+86                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+89                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+92                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\gnazk\.gradle\caches\9.0.0\transforms\1eee4ca83c23737e2f10a147c528d648\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+93            </intent-filter>
+94        </receiver>
+95    </application>
+96
+97</manifest>
